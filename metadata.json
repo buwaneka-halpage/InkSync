@@ -1,0 +1,5 @@
+{
+  "name": "InkSync - Handwriting Replicator",
+  "description": "Upload your handwriting sample and convert any PDF document into your own handwriting with a customizable editor.",
+  "requestFramePermissions": []
+}
